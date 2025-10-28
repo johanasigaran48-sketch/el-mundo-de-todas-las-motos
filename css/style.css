@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    color: #eee;
+}
+header {
+    background: #ff0000;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+section {
+    padding: 40px;
+    text-align: center;
+}
+h2 {
+    color: #ff3b3b;
+}
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.galeria img {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    border: 2px solid #ff0000;
+    cursor: pointer;
+}
+.galeria img:hover {
+    transform: scale(1.1);
+}
+footer {
+    background: #ff0000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
